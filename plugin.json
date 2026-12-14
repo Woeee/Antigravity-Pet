@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "antigravity-pet",
+  "displayName": "Antigravity Pet",
+  "version": "1.0.0",
+  "description": "Windows desktop pet plugin for Google Antigravity featuring 草芽 (Sprout) & 小布丁 (Golden Shorthair Cat), MacBook working states, collapsible multi-session status pills, completion chimes, live 4-ring model quota gauges, and fullscreen-game auto-hide.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "启动或查看桌面小宠物的运行状态与模型剩余额度",
+    "把桌面小宠物形象切换成小布丁或草芽",
+    "让桌面小宠物演示搬来电脑工作与多会话气泡完成效果"
+  ],
+  "author": {
+    "name": "Antigravity Pet"
+  },
+  "license": "MIT",
+  "keywords": [
+    "desktop-pet",
+    "pixel-art",
+    "status-bar",
+    "quota",
+    "overlay"
+  ]
+}

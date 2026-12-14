@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "companion": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/mcp_server.py"
+      ]
+    }
+  }
+}

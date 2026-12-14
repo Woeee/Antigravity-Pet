@@ -1,0 +1,26 @@
+{
+  "antigravity-pet-lifecycle": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python ./scripts/hook_handler.py",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python ./scripts/hook_handler.py",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python ./scripts/hook_handler.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
