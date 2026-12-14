@@ -2,8 +2,9 @@
 
 仿照 Codex 风格的 **Google Antigravity** Windows 桌面小宠物插件，内置 **「草芽」** 与 **「小布丁」** 两套可扩展形象，实时联动会话状态与模型剩余额度。
 
-![草芽预览](docs/preview_sprout.png)
-![小布丁预览](docs/preview_pudding.png)
+
+https://github.com/user-attachments/assets/e7d299c2-220b-4be7-87c8-1f01c4e10d9d
+
 
 ## 核心特性
 
